@@ -20,4 +20,9 @@ for i in range(no_numbers):
 for i in range(no_symbols):
     password_list.append(random.choice(symbols))
 
-print(password_list)
+#shuffle
+random.shuffle(password_list)
+#make string
+password= "".join(password_list)
+
+print(f"Your password is: {password}")
