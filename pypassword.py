@@ -5,3 +5,7 @@ letters.extend(small)
 numbers= [i for i in range(10)]
 symbols= ['!','@','$','#','&','%','_','-','*']
 
+#collect user choices
+no_letters= int(input("How many letters do you want in your password?\n"))
+no_numbers= int(input("How many numbers do you want in your password?\n"))
+no_symbols= int(input("How many symbols do you want in your password?\n"))
